@@ -27,6 +27,7 @@ export type Database = {
           requirement_value: number
           xp_reward: number
         }
+        ComputedFields: never
         Insert: {
           category?: string
           code: string
@@ -59,6 +60,7 @@ export type Database = {
           email: string
           role: Database["public"]["Enums"]["app_role"]
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -80,6 +82,7 @@ export type Database = {
           is_active: boolean
           name: string | null
         }
+        ComputedFields: never
         Insert: {
           alert_types?: string[]
           created_at?: string
@@ -106,9 +109,10 @@ export type Database = {
           description: string | null
           display_order: number
           id: string
-          keywords: Json
+          keywords: NonNullable<Json>
           name: string
         }
+        ComputedFields: never
         Insert: {
           category_group: string
           code: string
@@ -116,7 +120,7 @@ export type Database = {
           description?: string | null
           display_order: number
           id?: string
-          keywords?: Json
+          keywords?: NonNullable<Json>
           name: string
         }
         Update: {
@@ -126,7 +130,7 @@ export type Database = {
           description?: string | null
           display_order?: number
           id?: string
-          keywords?: Json
+          keywords?: NonNullable<Json>
           name?: string
         }
         Relationships: []
@@ -144,10 +148,11 @@ export type Database = {
           updated_at: string
           week_id: string
         }
+        ComputedFields: never
         Insert: {
           attention_score?: number
           category_id: string
-          combined_score?: number | null
+          combined_score?: never
           created_at?: string
           engagement_score?: number
           id?: string
@@ -159,7 +164,7 @@ export type Database = {
         Update: {
           attention_score?: number
           category_id?: string
-          combined_score?: number | null
+          combined_score?: never
           created_at?: string
           engagement_score?: number
           id?: string
@@ -190,6 +195,7 @@ export type Database = {
           updated_at: string
           week_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           deprioritised_topics?: Json | null
@@ -226,6 +232,7 @@ export type Database = {
           is_active: boolean
           name: string
         }
+        ComputedFields: never
         Insert: {
           badge_icon?: string | null
           bonus_cp?: number
@@ -260,6 +267,7 @@ export type Database = {
           response_text: string
           week_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -290,6 +298,7 @@ export type Database = {
           predictor_type: string
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           country: string
           created_at?: string
@@ -320,6 +329,7 @@ export type Database = {
           subscribed_to: string[]
           unsubscribed_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -354,6 +364,7 @@ export type Database = {
           rarity: string
           team: string | null
         }
+        ComputedFields: never
         Insert: {
           category?: string
           code: string
@@ -384,7 +395,7 @@ export type Database = {
       }
       fragility_signals: {
         Row: {
-          core_components: Json
+          core_components: NonNullable<Json>
           created_at: string
           current_direction: string | null
           description: string
@@ -398,8 +409,9 @@ export type Database = {
           weekly_update_md: string | null
           why_it_matters: string
         }
+        ComputedFields: never
         Insert: {
-          core_components?: Json
+          core_components?: NonNullable<Json>
           created_at?: string
           current_direction?: string | null
           description: string
@@ -414,7 +426,7 @@ export type Database = {
           why_it_matters: string
         }
         Update: {
-          core_components?: Json
+          core_components?: NonNullable<Json>
           created_at?: string
           current_direction?: string | null
           description?: string
@@ -451,6 +463,7 @@ export type Database = {
           suggested_title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           ai_reasoning?: string | null
           created_at?: string
@@ -512,6 +525,7 @@ export type Database = {
           translated_text: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           field: string
@@ -558,6 +572,7 @@ export type Database = {
           updated_at: string
           yes_total: number | null
         }
+        ComputedFields: never
         Insert: {
           app_id: string
           category: string
@@ -621,6 +636,7 @@ export type Database = {
           title: string
           xp_multiplier: number
         }
+        ComputedFields: never
         Insert: {
           bonus_points?: number
           challenge_type?: string
@@ -670,6 +686,7 @@ export type Database = {
           name: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           category: string
           created_at?: string
@@ -711,6 +728,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           ai_analysis?: string | null
           category?: string
@@ -785,6 +803,7 @@ export type Database = {
           weekly_rank: number | null
           xp_total: number
         }
+        ComputedFields: never
         Insert: {
           accuracy_pct?: number | null
           all_time_rank?: number | null
@@ -854,6 +873,7 @@ export type Database = {
           status: string
           tenant_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -898,6 +918,7 @@ export type Database = {
           referrer_session_id: string
           tenant_id: string
         }
+        ComputedFields: never
         Insert: {
           bonus_awarded?: boolean
           created_at?: string
@@ -926,6 +947,7 @@ export type Database = {
           tenant_id: string
           unlocked_at: string
         }
+        ComputedFields: never
         Insert: {
           achievement_id: string
           id?: string
@@ -959,6 +981,7 @@ export type Database = {
           set_id: string
           tenant_id: string
         }
+        ComputedFields: never
         Insert: {
           bonus_claimed?: boolean
           completed_at?: string
@@ -994,6 +1017,7 @@ export type Database = {
           session_id: string
           tenant_id: string
         }
+        ComputedFields: never
         Insert: {
           acquired_at?: string
           card_id: string
@@ -1027,6 +1051,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1053,6 +1078,7 @@ export type Database = {
           updated_at: string
           wallet_address: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -1097,6 +1123,7 @@ export type Database = {
           updated_at: string
           week_id: string
         }
+        ComputedFields: never
         Insert: {
           contrarian_view?: string | null
           created_at?: string
@@ -1127,19 +1154,20 @@ export type Database = {
           created_at: string
           id: string
           market_moves_md: string | null
-          market_snapshot: Json
+          market_snapshot: NonNullable<Json>
           news_digest_md: string | null
           updated_at: string
           week_end: string
           week_id: string
           week_start: string
         }
+        ComputedFields: never
         Insert: {
           citations?: Json | null
           created_at?: string
           id?: string
           market_moves_md?: string | null
-          market_snapshot?: Json
+          market_snapshot?: NonNullable<Json>
           news_digest_md?: string | null
           updated_at?: string
           week_end: string
@@ -1151,7 +1179,7 @@ export type Database = {
           created_at?: string
           id?: string
           market_moves_md?: string | null
-          market_snapshot?: Json
+          market_snapshot?: NonNullable<Json>
           news_digest_md?: string | null
           updated_at?: string
           week_end?: string
@@ -1172,6 +1200,7 @@ export type Database = {
           version: number
           week_id: string
         }
+        ComputedFields: never
         Insert: {
           content_md: string
           created_at?: string
@@ -1210,6 +1239,7 @@ export type Database = {
           url: string
           week_id: string
         }
+        ComputedFields: never
         Insert: {
           datapoints?: Json | null
           fetched_at?: string
